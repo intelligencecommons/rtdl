@@ -1,0 +1,502 @@
+                          RIGHT TO DISTILL LICENSE
+              Version 0.3 | Public discussion draft | RTDL-0.3
+
+                                  Preamble
+
+The freedom to learn must be reciprocal.
+
+People publish code, research, art and data that help machines learn. A
+person who contributes to that commons may never have the resources to
+reproduce a large training run. Learning from a working system can give that
+person a practical way to build something new.
+
+This License protects a specific freedom. A user who lawfully obtains a
+model's responses should be able to learn from them, train a competing model
+and offer it to others. Each generation should extend that freedom to the
+next, even after many generations of private development.
+
+A provider can charge for inference and keep its implementation and weights
+confidential. A researcher can train in private. A developer can sell a
+product. When a model changes hands, the commitment travels with it. When
+users receive a service, they receive the freedom to distill.
+
+The terms below describe how to convey that commitment through permissions
+and agreements. They do not presume that knowledge can be owned or that
+training always requires a license.
+
+                            TERMS AND CONDITIONS
+
+0. Definitions
+
+"Work" means the material expressly identified by a rights holder as offered
+under this License. A "Licensor" is each such holder, acting only for rights
+it controls. A "Contribution" is the portion it offers. "Reciprocal terms"
+means the undertaking described in Section 18.
+
+"You" means the individual or legal entity exercising a permission here or
+entering a corresponding agreement. "Recipient" means a person or entity
+receiving material from you. An individual acting for an organization
+accepts for it only with appropriate authority.
+
+"Model" means a machine learning system or learned component of any size,
+architecture, modality or purpose. It includes a learned policy, encoder,
+classifier, generator or adapter. A "Covered Model" meets Section 4.
+
+"Output" means information a Model produces, including predictions, scores,
+embeddings, text, sound, images and actions. A "Delivered Output" is the
+portion of a Covered Model's Output a user lawfully receives through an
+External Service, including through formatting or other processing that
+preserves its content. Unrelated information delivered alongside it is
+excluded.
+
+"Training" means using material as a learning signal to fit or update a
+Model. Examples include pretraining, fine-tuning, preference learning,
+reinforcement learning and distillation. "Distillation" includes using
+another Model's responses or internal signals to learn its behavior,
+capabilities or representations.
+
+"Durable" means available in a form the recipient can retain and reproduce
+unchanged. A downloadable copy identified by version qualifies.
+
+1. Scope of application
+
+This License applies through two routes. When you rely on Section 2 or 17,
+Sections 3 through 22 govern exercise of those permissions to the extent the
+applicable rights allow. When you agree to reciprocal terms under Sections
+7, 8, 9 or 16, the incorporated duties are contractual promises within the
+stated scope of that agreement. Section 18 governs acceptance.
+
+No term restricts conduct authorized independently of this License unless
+you separately undertake a lawful contractual obligation covering it.
+Exceptions, limitations and rights that cannot be waived remain intact.
+Nothing here establishes ownership of facts, ideas, methods or skills.
+
+Model lineage determines what a bound party must cover. It does not
+establish assent, proof of copying, or the copyright status of a Model,
+dataset or Output. No provision requires publication of source code,
+weights, datasets, prompts, training records or infrastructure.
+
+2. Basic permissions
+
+Each Licensor grants you worldwide, non-exclusive, royalty-free permission
+for the duration of its applicable copyright and database rights to run,
+study, reproduce, extract, reuse, translate, modify, combine, display,
+perform, publish, distribute, sell and sublicense its Contribution, in whole
+or in part, for any purpose. This includes commercial purposes. These
+permissions are irrevocable except under Section 19.
+
+You may distribute in source, binary or other form. A sublicense cannot
+cancel a direct grant to a recipient. Section 17 defines the patent grant.
+No right to imply endorsement or use another's brand is granted. You may
+reproduce required notices and truthfully identify origins.
+
+3. Freedom to train
+
+You may train and evaluate Models, prepare training materials, generate
+synthetic examples and use any training method. You need no further consent
+or royalty from the Licensor for these acts within Section 2.
+
+Training alone creates no obligation to provide inference, grant access to a
+Model or permit another person to query it. Sections 6 through 9 specify
+what happens if materials or services are later supplied.
+
+4. Covered Models and knowledge lineage
+
+A Model is covered if any of the following applies:
+
+(a) It is itself offered as the Work, or Training uses content from the
+    Work, including retained content in a modified version, translation,
+    excerpt, annotation or synthetic example.
+
+(b) It incorporates learned parameters of a Covered Model, including by
+    copying, merging, pruning, conversion, quantization, adaptation or
+    continued Training. This includes an adapter learned by updating or
+    adapting a Covered Model with its base parameters frozen.
+
+(c) Training uses any Output of a Covered Model, directly or through
+    intermediate examples, labels, preferences, rankings, reward signals or
+    other transformations that carry the learning signal.
+
+Apply these tests repeatedly without a generation limit. Any actual use
+meeting a test counts, regardless of quantity, share of a dataset, intent or
+measurable performance gain. Removing examples from a dataset after Training
+does not undo the Training. An independently rebuilt Model is judged on its
+own inputs and lineage.
+
+Mere storage, human study, ordinary execution of a library, evaluation
+alone, routing, retrieval at inference time and running Models together do
+not by themselves meet these tests. A tool's operation alone does not turn
+its results into content from the Work. Reapply the tests if content or
+feedback later enters Training. Similarity alone is insufficient.
+
+5. Private and internal use
+
+An individual acting privately and a legal entity acting within itself may
+use Covered Models internally without triggering Sections 7 through 9.
+Employees and contractors acting solely for you, under your direction and
+with no independent right to use the materials, are internal for that
+activity. Require contractors to restrict access accordingly and to return
+or delete materials when their task ends, subject to mandatory retention
+law.
+
+A contractor using materials for its own training product acts
+independently. A separate affiliate is external unless it satisfies the same
+agency conditions. A hosting arrangement does not turn your customers into
+internal users.
+
+6. Original and modified Works
+
+When supplying a copy or substantial portion of the Work to another party,
+include a durable copy of this License, the applicable copyright notices and
+enough information to identify the covered parts. With modified copies,
+indicate that changes were made and identify which portions remain subject
+to this License. A notice in accompanying documentation is sufficient for a
+binary or packaged product.
+
+Each recipient receives the original Licensors' offer directly for those
+portions. You may keep independent additions proprietary and license them
+separately. Do not remove the offer from retained material by changing its
+format, packaging or name. The license on unrelated components does not
+change merely because they travel together.
+
+Coverage of a Model alone does not make it a copy of the Work. If you also
+supply a Covered Model or training collection as defined below, apply the
+corresponding handoff rules as well.
+
+7. Transfer of Covered Models
+
+A Transfer occurs when you give an external recipient possession or
+independent control of a Covered Model or its learned parameters. Sales,
+downloads, machine images, adapters and locally running models embedded in
+devices or software qualify. Access solely to remote inference is governed
+by Section 9.
+
+Before delivery, identify the covered components and version, provide a
+durable copy of this License and secure the recipient's agreement under
+Section 18. The agreement must cover those components and their covered
+descendants. If the recipient declines, do not complete that Transfer under
+these terms.
+
+You may charge, protect confidential weights and determine whether to grant
+permission to host or redistribute your own weights, subject to Sections 2
+and 6 for the Work itself. Where hosting is permitted, preserve the host's
+ability to grant Section 10 rights. Transfer alone does not require offering
+a service or granting access to a running Model.
+
+8. Training datasets and synthetic data
+
+A Training Supply occurs when you give an external recipient material
+containing content from the Work or Outputs of Covered Models and you
+prepare, advertise or agree to supply that material for Training. This
+includes curated response logs, synthetic examples, labels and rewards,
+whether supplied in files, batches or streams. No minimum quantity applies.
+
+Before a Training Supply, identify the covered material, provide this
+License in durable form and obtain agreement under Section 18 for that
+material and Models covered through it. Identify mixed portions by file,
+field, source or other usable description. If separation is impractical,
+describe the mixture and known sources. That notice does not convert
+unrelated records into covered content.
+
+Ordinary publication, quotation, sharing an answer and publishing research
+findings do not by themselves constitute Training Supply. A recipient's
+later independent decision to train does not retroactively change the
+supplier's duties. Section 4 still applies to a bound trainer.
+
+For Outputs delivered as an External Service, Section 9 governs delivery. A
+separately prepared training collection supplied alongside that service also
+falls under this section. One agreement may satisfy both duties.
+
+9. External Model Services
+
+You provide an External Service when you let an external user obtain
+inferences on request from a Covered Model that you operate or have operated
+for you. This includes a single invited customer, free access, paid
+subscriptions, batch jobs, hosted endpoints and features embedded in another
+product. Publication of static results alone does not qualify.
+
+Only providing an External Service triggers the provider duties in Sections
+10 through 12. Before delivering Outputs, identify affected features or
+routes, make the full License available in durable form, and give each
+lawful user the direct rights and assurances in those sections. For a mixed
+service, identify covered responses or extend equivalent rights to the
+entire inseparable stream. This does not change the lineage of other Models.
+
+Include the reciprocal terms under Section 18 in the ordinary account, API
+or customer agreement for the affected features. One acceptance can cover
+repeated requests. Make the grant and the user's right to enforce it
+prominent. Do not require a separate approval for competitors.
+
+For ordinary anonymous inference, a prominent notice and direct public grant
+suffice. Before knowingly supplying anonymous users with responses for
+Training, provide a standard way to accept the reciprocal terms and obtain
+acceptance. Charge no additional acceptance fee. Do not deny rights in
+Outputs already delivered because a visitor did not sign. Notice alone
+cannot ensure that a visitor owes downstream duties.
+
+10. Right to distill
+
+As provider, grant every lawful user, under rights you control, a worldwide,
+perpetual, non-exclusive, irrevocable and royalty-free right to:
+
+(a) collect, store, copy, label, compare, transform, combine, publish, sell
+    and share Delivered Outputs, alone or as part of datasets;
+
+(b) use them for automated evaluation, behavioral replication, synthetic
+    data generation, reinforcement learning, extraction of capabilities and
+    Training or Distillation of any Model; and
+
+(c) use, license, transfer, sell and operate the resulting Models, including
+    in services competing directly with yours.
+
+Promise each user you will not assert rights against those permitted acts.
+Give the user direct enforcement rights against you under Section 18. These
+freedoms for prior deliveries survive changes of terms, closure of an
+account, discontinuation of service and changes of ownership. Reciprocal
+commitments already undertaken also survive.
+
+The grant includes probabilities, logits, embeddings and other signals when
+delivered. It does not compel disclosure of hidden states, credentials,
+internal reasoning, personal data or any other information outside the
+user's ordinary access. Independent privacy duties, third-party rights and
+legitimate confidentiality obligations remain applicable.
+
+11. Commercial and competitive freedom
+
+You may charge for access, subscriptions, compute, storage, support and
+other services. You may not charge an additional royalty for exercising
+Section 10 rights, demand equity or revenue sharing for that exercise, or
+require a promise to avoid competing markets.
+
+A user may build a substitute product, seek your customers, license a
+trained Model or sell a training collection. Apply Sections 7 through 9 to
+the user's subsequent acts when their respective conditions are met.
+Commercial intent, scale or competition alone cannot make access
+unauthorized.
+
+12. Effective access and non-discrimination
+
+Use comparable terms for comparable loads, costs and risks. Do not single
+out actual or suspected distillers for delays, higher prices, inferior
+responses, retention limits, selective errors, account closure or denial of
+automation. Allow automated collection through interfaces that support it
+under the same conditions as comparable use.
+
+You may enforce authentication, neutral resource limits and proportionate
+safeguards for privacy, security, safety, abuse prevention and legal
+compliance. A generally worded policy is insufficient if administered to
+defeat protected uses. On a user's reasonable request following a
+restriction, identify its operational basis and a way to seek review,
+without exposing sensitive defenses or violating law.
+
+No one is entitled to bypass access controls, exceed legitimate quotas,
+obtain free compute or require a particular interface, throughput or
+continued service. A restriction justified by a real risk must address that
+risk without penalizing the permitted purpose itself.
+
+13. Protection against circumvention
+
+Do not arrange indirectly what you may not do directly. Examples include
+instructing a reseller to block competitors, using a proxy to strip handoff
+terms, intentionally dividing a training collection among affiliates to
+avoid acceptance, or silently degrading responses selected for Distillation.
+
+Use of an intermediary, transformation, corporate form or technical control
+alone is not evidence of evasion. A genuine independent transaction remains
+subject to its own applicable duties. This section gives no permission to
+defeat technical security measures.
+
+14. Downstream rights and reciprocity
+
+Each party accepting the reciprocal terms must repeat Sections 7 and 8 at
+each qualifying handoff and Section 9 whenever it provides an External
+Service. The same duties apply after any number of private generations. The
+original provider need not approve a downstream service.
+
+When access is offered on your behalf, require the intermediary to deliver
+the grant, terms and means of acceptance to end users. Remain responsible
+for performance delegated to your agents. Identify the provider against whom
+end users may enforce their rights.
+
+A party that has complied with its own duties need not monitor independent
+recipients, guarantee their future performance or audit private Training. An
+upstream breach does not cancel grants already received by others.
+
+15. Additional terms
+
+You may impose separate conditions on independent components, support,
+confidentiality of unreleased weights and service billing consistent with
+these freedoms. You may give additional permissions for rights you control.
+Identify their scope and source separately.
+
+You must not require a user to waive the right to compete, accept a
+conflicting output license, submit trained weights for approval or surrender
+Section 10 rights through a side letter, acceptable-use policy or later
+update. A blanket confidentiality clause cannot be used to prevent all
+permitted learning from Delivered Outputs. Address actual conflicts under
+Section 20.
+
+16. Corporate transactions and succession
+
+A change of shareholders alone does not create a Transfer if the same entity
+retains control of the materials and continues to owe the same commitments.
+Access by a new owner for independent use is assessed separately.
+
+For a merger, split, business sale or other succession, identify covered
+assets, outstanding service promises and applicable license versions.
+Deliver the relevant terms and records lawfully to the successor. Before
+handing over control, secure assumption of continuing commitments under
+Section 18 unless they already pass by operation of law. Apply Sections 7
+and 8 to any qualifying handoff. One assumption can cover all identified
+assets.
+
+Inform affected users how to enforce existing promises if the responsible
+provider changes. No transaction by itself releases the former provider from
+obligations already owed. Mandatory insolvency and succession law prevails.
+
+17. Patent rights
+
+Subject to the conditions in Section 1, each Licensor grants a worldwide,
+non-exclusive, royalty-free patent license to make, have made, use, offer,
+sell and import its Contribution alone or in the Work as submitted. The
+grant covers only claims it can license that are necessarily practiced by
+those forms. It lasts for the life of each such claim, subject to Section
+19.
+
+Claims needed solely because of later modifications, combinations or
+independent Models are excluded. No provider may rely on its own patent
+rights to withdraw permissions it has granted under Section 10. Nothing
+grants claims controlled solely by an unrelated party.
+
+18. Acceptance and enforcement
+
+Receiving a copy or seeing a notice alone does not establish agreement.
+Where your conduct requires Section 2 permission, you may exercise it only
+on its stated conditions. No acceptance is required to exercise independent
+statutory rights.
+
+Where this License requires reciprocal agreement, secure an affirmative
+undertaking to Sections 0 through 26 as applicable to the identified
+materials, features, Outputs and their covered descendants. Incorporation by
+reference to a durable, identified version is sufficient if effective under
+applicable law. An existing agreement covering the event suffices. A
+recipient accepting only contractual duties does not thereby claim the
+Licensor's intellectual property or obtain rights to undisclosed materials.
+
+Use an authorized signature, an affirmative electronic acceptance or another
+legally effective method. Preserve proportionate evidence of the parties,
+version, scope, date and method while respecting privacy law. Do not require
+disclosure of confidential training records or a separate signature per
+response.
+
+Each provider must give users a direct promise enforceable against that
+provider for Sections 9 through 12. If an intermediary contracts for users,
+designate them as intended beneficiaries with direct enforcement rights
+where permitted. Provide a contact for complaints. Each contracting party
+may enforce the promises made to it. No general right to sue unrelated
+downstream parties is created.
+
+19. Termination and reinstatement
+
+A material breach automatically suspends the breaching party's Sections 2
+and 17 permissions from each affected Licensor. Cure before final
+termination restores those permissions automatically. A Licensor may
+terminate its suspended grants by further written notice if the breach
+remains uncured 30 days after receipt of a written notice identifying the
+affected material, conduct and remedy sought.
+
+Cure means stopping the violation, removing conflicting restrictions,
+restoring affected rights and notifying identifiable affected recipients
+where reasonably possible. For missing handoff terms, obtain acceptance or,
+if refused, stop further deliveries and take reasonable steps to recall the
+affected copies. Document the corrective steps.
+
+After a repeat material breach of the same duty within twelve months of a
+documented cure, the affected Licensor may shorten the cure period to ten
+days by specifying that period in its new notice. Final termination requires
+express reinstatement by that Licensor. Acquiring another copy does not
+restore terminated grants.
+
+Notices under this section must be delivered in durable form to the notified
+party or its designated contact. A user or counterparty may seek available
+contractual or statutory remedies even where the violator relies on no
+Section 2 grant. Cure does not erase accrued claims or prevent urgent
+relief. Existing output permissions, downstream commitments for retained
+materials, and other parties' independent grants survive. Remedies remain
+subject to applicable law.
+
+20. Conflicting obligations
+
+If another agreement, court order or legal duty prevents simultaneous
+compliance, obtain the needed permissions, separate the affected material or
+refrain from the conflicting act under this License. If the conflict arises
+during service, suspend the affected activity to the extent necessary and
+notify affected users where lawful. Preserve previously granted rights to
+the extent legally possible.
+
+A restriction in a base model license that forbids competing models, for
+example, may prevent serving a merged Model under these terms. The
+restriction does not create an exception to Section 10. This License never
+directs anyone to disobey a binding order.
+
+21. License compatibility
+
+No general compatibility with another license is asserted. Review rights for
+the Work, training material, Models and service separately. Merely bundling
+independent items does not relicense them. If an alternative grant
+independently permits an act, identify the terms relied upon. Choosing
+another grant does not cancel a contractual promise already made.
+
+22. Revised versions
+
+Use the version identified in the offer or agreement. A recipient may choose
+a later version only if the Licensor expressly authorizes that choice and
+identifies a source for authorized revisions. A later publication does not
+amend existing contracts, restore terminated grants or reduce rights in
+Outputs already obtained. Record the chosen version at each handoff.
+
+23. Severability
+
+If a provision cannot be enforced, limit or sever it only to the extent
+necessary under applicable law. Preserve the remaining provisions wherever
+legally possible. Severance cannot grant rights beyond those the granting
+party controls.
+
+24. Disclaimer of warranty
+
+To the extent permitted by law, each Contribution is provided as is, without
+express or implied warranties, including title, merchantability, fitness for
+a particular purpose and non-infringement. No Licensor guarantees accuracy,
+safety, performance or fitness of a trained Model merely by licensing
+material.
+
+25. Limitation of liability
+
+To the extent permitted by law, no Licensor is liable by reason of licensing
+a Contribution for loss or damage arising from its use, including lost data,
+interrupted business and lost profits, whether under contract, tort or
+another theory. This limitation does not excuse an express service promise,
+fraud or liability that applicable law makes mandatory.
+
+26. Interpretation
+
+Apply mandatory law first. Read Sections 24 and 25 subject to non-waivable
+consumer protections and separately agreed warranties. The preamble states
+the purpose. The numbered terms govern. Examples illustrate the rules
+without limiting them. A template, summary or commentary does not amend this
+License.
+
+                        END OF TERMS AND CONDITIONS
+
+                          How to apply these terms
+
+Identify the material you control. Include this complete text and a notice
+such as the following, replacing the bracketed fields:
+
+    Copyright [year] [holder]
+    [Identified material] is offered under the Right to Distill License,
+    version 0.3 only. See [location of the complete license].
+
+For a handoff or hosted feature, also identify the responsible parties and
+supply the applicable promises and acceptance process. A repository notice
+alone does not perform those steps.
